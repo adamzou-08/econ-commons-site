@@ -1,0 +1,133 @@
+{
+  "course": "econ0010",
+  "files": {
+    "00_README.md": {
+      "sha256": "dff0339ac470882412649bf187375228e8b0b8d74626687a2ee1e62e12fe2fab",
+      "size": 2817
+    },
+    "01_project-instructions.txt": {
+      "sha256": "3274bd01125cd61dcf7072a1876d3432ce1cf4cf9dc0ad39b21ab5c62a6523c1",
+      "size": 1218
+    },
+    "02_prepare.md": {
+      "sha256": "1f45f542cc6d1f8c65745d6620812b731aed4897bb6d4f5efca87bb6e464c396",
+      "size": 14003
+    },
+    "03_pack-tool.md": {
+      "sha256": "8374aa13fea779231e53cd43341353efcfb9f74b3a31772add25d875aefd1b2f",
+      "size": 114776
+    },
+    "04_coverage.md": {
+      "sha256": "5264168e33e9657a3398fe23215156aad824dd5b90be90743be7ab211e5b153e",
+      "size": 1015
+    },
+    "05_correctness.md": {
+      "sha256": "ea4fe2d6001c2bbf3519ddf3945eae5a4b74765b1a1789e2685e6d564eef13b0",
+      "size": 995
+    },
+    "06_methods/common-confusions.md": {
+      "sha256": "3257e4c1ffc805530d27e8f275ac34b02ea1f58c0737f71e3752dc360e04adb6",
+      "size": 2172
+    },
+    "06_methods/explanation-rules.md": {
+      "sha256": "c7646f8ab8d1d5eecad4ff88c84c12eafce57b0b5c46a0682c28d11d26ea5380",
+      "size": 3956
+    },
+    "06_methods/teaching-approach.md": {
+      "sha256": "06a0b147a878d5dc87711d518897948e676ac650bf04e540437e0bc19834921a",
+      "size": 6838
+    },
+    "06_methods/teaching-cases.md": {
+      "sha256": "35da6559219b211a30b19ef13518cc0ccf3f56f189c04aef258f52c617909362",
+      "size": 10778
+    },
+    "06_methods/video-links.md": {
+      "sha256": "490720e4d8daccc1cdb5dca0da28939c10528ab767dc0c9476bce55f3ad3b59c",
+      "size": 3744
+    },
+    "07_course-note.md": {
+      "sha256": "70857dd9694a7212bf7274cfda21a8e5e57b7a785116dd1ff8ea5ce22c9dbdf5",
+      "size": 1322
+    },
+    "08_topics.md": {
+      "sha256": "054629d741a5edf6b837d5a83b6c5e11cea23b82bc7b6b32df85573ce98f1918",
+      "size": 1149
+    },
+    "09_formula-sheet_ECON0010.md": {
+      "sha256": "0a22b40244cff28469eb30e18e13138a2fd3147301945d2450797ee5cbb6aba7",
+      "size": 11138
+    },
+    "10_chapter-notes/01_sets_functions_and_notation.md": {
+      "sha256": "51215a4b9c45508909d201d226095019b6b6d6b4e357279b764c3dbceb57209d",
+      "size": 4115
+    },
+    "10_chapter-notes/02_vectors_matrices_and_linear_systems.md": {
+      "sha256": "825a64a8f75adfb515c18df91d91af5202ffc170e1b877cdc355a106d9b7a713",
+      "size": 3785
+    },
+    "10_chapter-notes/03_determinant_eigenvalues_and_powers.md": {
+      "sha256": "6ced8be9405a5b7038ba4d202f8466d86f997c747192eefc3aa2e06537c580ef",
+      "size": 3634
+    },
+    "10_chapter-notes/04_differentiability_gradient_and_chain_rule.md": {
+      "sha256": "c75f6678af255741d83f747574f1ab625c95b1b5c4fab7c26f7f8c52279f9c6c",
+      "size": 5694
+    },
+    "10_chapter-notes/05_taylor_hessian_and_optimisation.md": {
+      "sha256": "df894baeadcd832cfd86aae53953c3cf1833608489f31cabb423345325172c31",
+      "size": 5112
+    },
+    "10_chapter-notes/06_networks_and_data_orientation.md": {
+      "sha256": "017963bffd5ac5e740e4e58953a0dec09d2a8c27ddada578cc5cf8f37d86a5ee",
+      "size": 5510
+    },
+    "10_chapter-notes/07_constrained_optimisation_and_tangent_soc.md": {
+      "sha256": "0addd361fcb3312b26a3506f25868a274d6dfbf61b5ba054b3c3b21af7c26cc0",
+      "size": 3608
+    },
+    "10_chapter-notes/08_class1_economic_models_and_mathematica.md": {
+      "sha256": "9d9ed2227791a50eb3603bda16c9ae326f6353f1d8d901e643ef1799b9fb8181",
+      "size": 3995
+    },
+    "10_chapter-notes/09_first_order_dynamics_and_stability.md": {
+      "sha256": "53e08fdd00997258166f225015ad0016053b23b972dcfe65afb41d5525ae1ad1",
+      "size": 3482
+    },
+    "10_chapter-notes/10_matrix_dynamics_exponential_and_linearisation.md": {
+      "sha256": "7669aa439fd3df2d588eadc83ecda188309b6414dfad3ace09ac5170be43403b",
+      "size": 4434
+    },
+    "10_chapter-notes/11_comparative_statics_and_envelope.md": {
+      "sha256": "d2b0b38a8bfb79c50f98bdaff2cd815fbb88300b11dcde867d196ec197019b16",
+      "size": 4072
+    },
+    "10_chapter-notes/12_week2_economic_applications_and_coverage.md": {
+      "sha256": "bd1671282e8b04c747aa5530ebca26e8b3d5cc48973be19d83b70f1045ebf27b",
+      "size": 6148
+    },
+    "10_chapter-notes/14_week3_basis_spectral_and_models.md": {
+      "sha256": "bdb8257e4005818ed9f9d21afa0cef5bfef0119910b6ba24e5cad44d49b93473",
+      "size": 653
+    },
+    "11_TEACHING_SKILL.md": {
+      "sha256": "d50b29da3f9624790493f7c90284b0b904e7cb99af4d17a56c77f6eec067a047",
+      "size": 48413
+    },
+    "12_example-dialogues.md": {
+      "sha256": "9f31c645f7be039ca26751453922cde892176332ec2bfbc30badbba06b3e43e1",
+      "size": 16853
+    },
+    "13_teaching-style-tests.md": {
+      "sha256": "b7db03c29b3804b8faf4ff4277e7d83dccaa02d679589ddcd21f06cbc3de447a",
+      "size": 6551
+    },
+    "14_my-profile.md": {
+      "sha256": "164aeb1374175acfcc57759a76934c4449ced882b149457c5cb8f5def7265260",
+      "size": 988
+    }
+  },
+  "lang": "en",
+  "mode": "release",
+  "pending": [],
+  "version": "1.2.1"
+}

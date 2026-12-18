@@ -1,0 +1,125 @@
+{
+  "course": "econ0005",
+  "files": {
+    "00_README.md": {
+      "sha256": "dddb3a29ed661d66c0418e74a8981188c6b901ab0340f7dc77d2e0d1a52d31fc",
+      "size": 2763
+    },
+    "01_project-instructions.txt": {
+      "sha256": "c72312e267859af03012a82cfd1a4fb0f4a65df65ec12ee06405865816cf5481",
+      "size": 1217
+    },
+    "02_prepare.md": {
+      "sha256": "1f45f542cc6d1f8c65745d6620812b731aed4897bb6d4f5efca87bb6e464c396",
+      "size": 14003
+    },
+    "03_pack-tool.md": {
+      "sha256": "8374aa13fea779231e53cd43341353efcfb9f74b3a31772add25d875aefd1b2f",
+      "size": 114776
+    },
+    "04_coverage.md": {
+      "sha256": "5264168e33e9657a3398fe23215156aad824dd5b90be90743be7ab211e5b153e",
+      "size": 1015
+    },
+    "05_correctness.md": {
+      "sha256": "ea4fe2d6001c2bbf3519ddf3945eae5a4b74765b1a1789e2685e6d564eef13b0",
+      "size": 995
+    },
+    "06_methods/common-confusions.md": {
+      "sha256": "3257e4c1ffc805530d27e8f275ac34b02ea1f58c0737f71e3752dc360e04adb6",
+      "size": 2172
+    },
+    "06_methods/explanation-rules.md": {
+      "sha256": "c7646f8ab8d1d5eecad4ff88c84c12eafce57b0b5c46a0682c28d11d26ea5380",
+      "size": 3956
+    },
+    "06_methods/teaching-approach.md": {
+      "sha256": "06a0b147a878d5dc87711d518897948e676ac650bf04e540437e0bc19834921a",
+      "size": 6838
+    },
+    "06_methods/teaching-cases.md": {
+      "sha256": "ac4275eb61a02c70b7132f678076c3a2c2b3535b279edb8ad95df8a188edec6b",
+      "size": 5424
+    },
+    "06_methods/video-links.md": {
+      "sha256": "9d7d632665c5f33a0a94a8920f9270a9371728097864f0e70503b1f503aca9de",
+      "size": 2856
+    },
+    "07_course-note.md": {
+      "sha256": "0d32a2c6886f58540cb739405f9bcc7111670b6a9080fde99e6e43611820961e",
+      "size": 1102
+    },
+    "08_topics.md": {
+      "sha256": "ddb290c4ab7890ec8369d03317ef87a474f33f26774597af03e876dc43142572",
+      "size": 746
+    },
+    "09_formula-sheet_ECON0005.md": {
+      "sha256": "1a1543967addc5ade70bdad8045f9f3fccd532ab12801111f7e90564da2386a0",
+      "size": 12664
+    },
+    "10_chapter-notes/01_probability_events_and_counting.md": {
+      "sha256": "1413b698e56bc0eab1910a1c9bd9de94f9736ab7880209c00ef07c15e6bd0842",
+      "size": 4350
+    },
+    "10_chapter-notes/02_conditional_probability_bayes_independence.md": {
+      "sha256": "cee8340be28cef217bc634c7cd1050792e13e25008ef044b3f6b89805efa2b17",
+      "size": 3294
+    },
+    "10_chapter-notes/03_random_variables_distributions_and_joint_tables.md": {
+      "sha256": "2a90647a670197faa4dee19fee23021219273422e9c963fb22f02a3f3d6a3780",
+      "size": 3312
+    },
+    "10_chapter-notes/04_expectation_covariance_and_population_regression.md": {
+      "sha256": "ce8456ccf92ee0e5e368a2d16c3ed5ef3cef95f6ea898dfc1aa975c3b4608913",
+      "size": 3662
+    },
+    "10_chapter-notes/05_lln_clt_and_sampling_distributions.md": {
+      "sha256": "2eabf7bcd7fcd3785ec8b99d3d95b6141998c1e8b7bb11e142857deca912d0bf",
+      "size": 4442
+    },
+    "10_chapter-notes/06_point_estimation_and_confidence_intervals.md": {
+      "sha256": "ee0308dea5a7f01a987e889671762b77b88ae2ba0a064604d731d08844066898",
+      "size": 3970
+    },
+    "10_chapter-notes/07_hypothesis_testing_and_decision_errors.md": {
+      "sha256": "bed9edee20b760d7351efbc70afb65b7ef50e44c2ab433edccc886530fdcc4f8",
+      "size": 3730
+    },
+    "10_chapter-notes/08_point_estimation_likelihood_and_boundaries.md": {
+      "sha256": "67f6b09893a0d40d370e3537176e88bcb7d1210ec78a63833fd9dd6c65c0e856",
+      "size": 5604
+    },
+    "10_chapter-notes/10_distribution_models_and_parameter_conventions.md": {
+      "sha256": "df0f3fa0581c5c91469b3d89349b7ec59e898a5c24b00ecfa7ba90bcece6df57",
+      "size": 9304
+    },
+    "10_chapter-notes/11_variable_transforms_support_and_branches.md": {
+      "sha256": "c900e4bb1caac9cd99249b0fcdbf1d3dfd32291a78ec7f1e47f82120daa558c2",
+      "size": 6177
+    },
+    "10_chapter-notes/12_week03_probability_ii.md": {
+      "sha256": "24eb7d8780f4e978856e2898a0800bc7acda0c603f2906156519d3e60f6bf508",
+      "size": 1068
+    },
+    "11_TEACHING_SKILL.md": {
+      "sha256": "d50b29da3f9624790493f7c90284b0b904e7cb99af4d17a56c77f6eec067a047",
+      "size": 48413
+    },
+    "12_example-dialogues.md": {
+      "sha256": "9f31c645f7be039ca26751453922cde892176332ec2bfbc30badbba06b3e43e1",
+      "size": 16853
+    },
+    "13_teaching-style-tests.md": {
+      "sha256": "b7db03c29b3804b8faf4ff4277e7d83dccaa02d679589ddcd21f06cbc3de447a",
+      "size": 6551
+    },
+    "14_my-profile.md": {
+      "sha256": "164aeb1374175acfcc57759a76934c4449ced882b149457c5cb8f5def7265260",
+      "size": 988
+    }
+  },
+  "lang": "en",
+  "mode": "release",
+  "pending": [],
+  "version": "1.2.1"
+}

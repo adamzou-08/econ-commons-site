@@ -1,0 +1,308 @@
+[
+  {
+    "id": "VR-LA-001",
+    "topic": "Linear transformation",
+    "topics": [
+      "Linear transformation",
+      "Basis vectors",
+      "Matrix-vector multiplication",
+      "线性变换",
+      "矩阵乘法"
+    ],
+    "creator": "3Blue1Brown",
+    "title": "Linear transformations and matrices | Chapter 3, Essence of linear algebra",
+    "url": "https://www.youtube.com/watch?v=kYB8IZa5AuE",
+    "companion_url": "https://www.3blue1brown.com/lessons/linear-transformations/",
+    "language": "English；本次读取 English 字幕，中文字幕可用性未核实",
+    "modules": [
+      "ECON0006/0010"
+    ],
+    "routes": [
+      "Concept intuition",
+      "Exam method"
+    ],
+    "watching_goal": "理解 matrix columns 为什么记录 basis vectors 的像，以及线性组合为什么决定乘法规则。",
+    "after_watching_question": "给出新的 basis vectors 的像时，能否不背逐项规则，求出一个新向量的像？如果换成非线性函数，这个重建步骤为什么可能失效？",
+    "prerequisites_and_scope": "需要 vector coordinates 和 linear combination；本节聚焦二维情形。",
+    "evidence_scope": "阅读该集存档 English 字幕全文；另实际查看官方文章中两张静态图示。没有完整观看动画；教学效果待学生独立作答验证。"
+  },
+  {
+    "id": "VR-LA-002",
+    "topic": "Inverse matrix",
+    "topics": [
+      "Inverse matrix",
+      "Linear systems",
+      "Column space",
+      "Null space",
+      "Singular matrix",
+      "逆矩阵",
+      "线性方程组"
+    ],
+    "creator": "3Blue1Brown",
+    "title": "Inverse matrices, column space and null space | Chapter 7, Essence of linear algebra",
+    "url": "https://www.youtube.com/watch?v=uQhTuRlWMxw",
+    "companion_url": "https://www.3blue1brown.com/lessons/inverse-matrices/",
+    "language": "English；本次读取 English 字幕，中文字幕可用性未核实",
+    "modules": [
+      "ECON0006/0010"
+    ],
+    "routes": [
+      "Concept intuition",
+      "Advanced review"
+    ],
+    "watching_goal": "理解 inverse 与信息恢复，并区分 singular system 的无解和多解。",
+    "after_watching_question": "保持同一个 singular matrix，只改变右端向量，为什么解的存在性可能改变？若已有一个解，怎样利用 null space 得到另一个解？",
+    "prerequisites_and_scope": "需要 matrix-vector multiplication；视频还讨论 rank、column space 和 null space，可能超出当前考核范围。",
+    "evidence_scope": "已读该集存档 English 字幕全文；未实际检查该集动画或配套图像。"
+  },
+  {
+    "id": "VR-LA-003",
+    "topic": "Gaussian elimination",
+    "topics": [
+      "Gaussian elimination",
+      "Pivot",
+      "Row exchange",
+      "Augmented matrix",
+      "消元",
+      "主元"
+    ],
+    "creator": "MIT OCW",
+    "title": "Lecture 2: Elimination with matrices",
+    "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-2-elimination-with-matrices/",
+    "companion_url": null,
+    "language": "English；本次读取 English 字幕，中文字幕可用性未核实",
+    "modules": [
+      "ECON0006/0010"
+    ],
+    "routes": [
+      "Exam method",
+      "Advanced review"
+    ],
+    "watching_goal": "理解 elimination 每一步的目的，以及 pivot position 为零时怎样判断和处理。",
+    "after_watching_question": "Pivot position 为零是否必然无唯一解？一次 row operation 为什么必须同步改变右端？怎样区分 0=0 与 0=1？",
+    "prerequisites_and_scope": "需要 linear systems；推荐的是整节 lecture，后半节 matrix 表达可能比本知识单元更深入。",
+    "evidence_scope": "阅读 MIT 18.06 Lecture 2 开头约 15 分钟的字幕段落，包含消元目标、pivot、row exchange 与失败情形；未研究整节视频。"
+  },
+  {
+    "id": "VR-PROB-001",
+    "topic": "Counting",
+    "topics": [
+      "Counting",
+      "Multiplication principle",
+      "Permutation",
+      "Combination",
+      "Equiprobable outcomes",
+      "计数",
+      "排列",
+      "组合"
+    ],
+    "creator": "MIT OCW",
+    "title": "Lecture 4: Counting",
+    "url": "https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-4-video-1/",
+    "companion_url": null,
+    "language": "English；本次读取 English 字幕，中文字幕可用性未核实",
+    "modules": [
+      "ECON0005"
+    ],
+    "routes": [
+      "Exam method",
+      "Concept intuition",
+      "Advanced review"
+    ],
+    "watching_goal": "掌握从结果构造过程推导 counting 公式的方法，而非只记题目关键词。",
+    "after_watching_question": "为什么原题恰好每个小组都被数两次？如果阶段选择数随路径变化，还能直接乘一组固定数字吗？如果结果不等可能，计数比还能当 probability 吗？",
+    "prerequisites_and_scope": "需要 sets 与 sample space；视频包含多个计数主题，按本周 slides 选择。",
+    "evidence_scope": "阅读 MIT 6.041SC Lecture 4 的两段字幕：等可能计数、树状构造、permutations，以及 combinations 的双重计数推导与边界检查；没有读完整节字幕。"
+  },
+  {
+    "id": "VR-PROB-002",
+    "topic": "Conditional probability",
+    "topics": [
+      "Conditional probability",
+      "Sample space",
+      "Renormalisation",
+      "Probability axioms",
+      "条件概率",
+      "样本空间"
+    ],
+    "creator": "MIT OCW",
+    "title": "Lecture 2: Conditioning and Bayes' Rule2",
+    "url": "https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-2-video-2/",
+    "companion_url": null,
+    "language": "English；本次读取 English 字幕，中文字幕可用性未核实",
+    "modules": [
+      "ECON0005"
+    ],
+    "routes": [
+      "Concept intuition",
+      "Exam method"
+    ],
+    "watching_goal": "理解 conditioning 如何改变关注范围和归一化分母，再连接到 Bayes 的反向条件。",
+    "after_watching_question": "为什么 P(B|B)=1？为什么通常 P(A|B) 与 P(B|A) 不同？如果 B 内不同结果的概率不等，应该保留什么？",
+    "prerequisites_and_scope": "需要 probability axioms；整节课前部含连续模型讨论、后部含 Bayes，部分内容可能属于 Extension 或练习桥接。",
+    "evidence_scope": "阅读 MIT 6.041SC Lecture 2 的指定段落，含模型回顾、conditioning 的缩放、定义和条件；另读末尾反向推断说明。字幕中的个别板书数字存在自我纠正或转录歧义，未据此重建原题。"
+  },
+  {
+    "id": "VR-PROB-003",
+    "topic": "Bayes theorem",
+    "topics": [
+      "Bayes theorem",
+      "Prior",
+      "Likelihood",
+      "Posterior",
+      "Base rate",
+      "贝叶斯",
+      "基准率"
+    ],
+    "creator": "3Blue1Brown",
+    "title": "Bayes theorem, the geometry of changing beliefs",
+    "url": "https://www.youtube.com/watch?v=HZGCoVF3YvM",
+    "companion_url": "https://www.3blue1brown.com/lessons/bayes-theorem/",
+    "language": "English；本次读取 English 字幕，中文字幕可用性未核实",
+    "modules": [
+      "ECON0005"
+    ],
+    "routes": [
+      "Concept intuition",
+      "Advanced review"
+    ],
+    "watching_goal": "建立 prior × likelihood → 筛选后的组成 → posterior 的联系，辨别条件方向。",
+    "after_watching_question": "80% 对应哪个方向的条件概率？分母为什么需要包含 false positives？若两个组被标记的概率相同，观察 flag 是否还会改变 prior？",
+    "prerequisites_and_scope": "需要 conditional probability；是否为当周核心或练习桥接由 UCL slides 决定。",
+    "evidence_scope": "已读该集存档 English 字幕全文；另查看官方配套文章的 prior 与 evidence 筛选两张静态图示。没有完整观看动画。"
+  },
+  {
+    "id": "VR-CALC-001",
+    "topic": "Taylor polynomial",
+    "topics": [
+      "Taylor polynomial",
+      "Taylor series",
+      "Local approximation",
+      "Coefficient",
+      "泰勒展开",
+      "局部近似"
+    ],
+    "creator": "3Blue1Brown",
+    "title": "Taylor series | Chapter 11, Essence of calculus",
+    "url": "https://www.youtube.com/watch?v=3d6DsjIBzJ4",
+    "companion_url": "https://www.3blue1brown.com/lessons/taylor-series/",
+    "language": "English；本次读取 English 字幕，中文字幕可用性未核实",
+    "modules": [
+      "ECON0006/0010"
+    ],
+    "routes": [
+      "Concept intuition",
+      "Advanced review"
+    ],
+    "watching_goal": "理解 Taylor coefficients 如何由匹配导数产生，以及局部近似和 convergence 的区别。",
+    "after_watching_question": "为什么 c₂ 不是直接等于 f″(0)？若把展开中心改成 a，为什么使用 (x−a) 的幂？有限阶近似和 infinite series 等于函数分别需要检查什么？",
+    "prerequisites_and_scope": "需要 derivative 与 second derivative；series 与 convergence 可能超出本周范围。",
+    "evidence_scope": "已读 Taylor series 存档 English 字幕全文，包括 coefficient 构造、factorial、换中心及 convergence 范围说明；未检查该集动画。"
+  },
+  {
+    "id": "VR-CALC-002",
+    "topic": "Derivative",
+    "topics": [
+      "Derivative",
+      "Difference quotient",
+      "Linear approximation",
+      "Remainder",
+      "导数",
+      "线性近似"
+    ],
+    "creator": "MIT OCW",
+    "title": "Clip 3: Linear Approximation and the Definition of the Derivative",
+    "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/resources/clip-3-linear-approximation-and-the-definition-of-the-derivative/",
+    "companion_url": null,
+    "language": "English；本次读取 English 字幕，中文字幕可用性未核实",
+    "modules": [
+      "ECON0006/0010"
+    ],
+    "routes": [
+      "Concept intuition",
+      "Exam method"
+    ],
+    "watching_goal": "看清 derivative 的极限定义怎样连接到有限位移的 linear approximation。",
+    "after_watching_question": "为什么有限 h 下不能直接把差商写成 f′(9)？如果需要确定误差不超过某个数，还需要什么信息？",
+    "prerequisites_and_scope": "需要 derivative 的定义；官方页面是原 lecture 的指定 clip。",
+    "evidence_scope": "阅读原视频字幕约 319–600 秒；推荐的官方 clip 覆盖 325–540 秒，超出 clip 的文字仅作上下文，未冒充 clip 的精确推荐时间。"
+  },
+  {
+    "id": "VR-CALC-003",
+    "topic": "Directional derivative",
+    "topics": [
+      "Directional derivative",
+      "Gradient",
+      "Linear map",
+      "Unit vector",
+      "Chain rule",
+      "方向导数",
+      "梯度"
+    ],
+    "creator": "MIT OCW",
+    "title": "Session 38 Clip: Directional Derivatives",
+    "url": "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/resources/clip-directional-derivatives/",
+    "companion_url": null,
+    "language": "English；本次读取 English 字幕，中文字幕可用性未核实",
+    "modules": [
+      "ECON0006/0010"
+    ],
+    "routes": [
+      "Concept intuition",
+      "Advanced review"
+    ],
+    "watching_goal": "理解任意方向导数如何通过直线路径计算，以及 unit speed 为什么重要。",
+    "after_watching_question": "把方向向量放大五倍时，随参数的变化率怎样改变？为什么 unit direction 的归一化能区分方向与速度？L(u) 和 gradient 各是什么类型的对象？",
+    "prerequisites_and_scope": "需要 partial derivatives 与 chain rule；官方 clip 比本次研究的字幕段落更长。",
+    "evidence_scope": "阅读 MIT 18.02SC Session 38 原视频 1812–2370 秒的字幕，含任意方向、unit speed、路径参数化和几何切片引入。未完整阅读 clip 或检查其动画；linear map 与 gradient 的对象区分是本项目结合既有反馈的教学设计，不能归称为该片段的完整原推导。"
+  },
+  {
+    "id": "VR-STAT-CLT-3B1B",
+    "topic": "Central Limit Theorem",
+    "topics": [
+      "CLT",
+      "Central Limit Theorem",
+      "Sampling distributions",
+      "中心极限定理"
+    ],
+    "creator": "3Blue1Brown",
+    "title": "But what is the Central Limit Theorem?",
+    "url": "https://www.3blue1brown.com/lessons/clt/",
+    "language": "English",
+    "modules": [
+      "ECON0005"
+    ],
+    "routes": [
+      "Concept intuition"
+    ],
+    "watching_goal": "观察重复求和、标准化怎样改变统计量的分布。",
+    "after_watching_question": "哪个分布改变了？原始观测值的分布有没有变化？",
+    "prerequisites_and_scope": "先区分 observation 和 sample mean。对应 Week 6 U6。",
+    "evidence_scope": "官方配套页和主题已核对。"
+  },
+  {
+    "id": "VR-STAT-CLT-MIT",
+    "topic": "Central Limit Theorem",
+    "topics": [
+      "CLT",
+      "Central Limit Theorem",
+      "Sampling distributions",
+      "中心极限定理"
+    ],
+    "creator": "MIT OpenCourseWare",
+    "title": "Lecture 20: Central Limit Theorem",
+    "url": "https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-20-video-1/",
+    "language": "English",
+    "modules": [
+      "ECON0005"
+    ],
+    "routes": [
+      "Exam method",
+      "Advanced review"
+    ],
+    "watching_goal": "复习 CLT 的条件和标准化，比较 sample mean 与 sum 的写法。",
+    "after_watching_question": "怎样用同一个 z-score 写出关于 sum 或 sample mean 的概率？",
+    "prerequisites_and_scope": "需要 expectation、variance 和 Normal CDF。Week 6 U6–U7 补充。",
+    "evidence_scope": "MIT OCW 官方课程页和主题已核对。"
+  }
+]

@@ -1,0 +1,359 @@
+[
+  {
+    "id": "TM-LA-001",
+    "title": "从 basis vectors 的去向引出 matrix multiplication",
+    "topics": [
+      "Linear transformation",
+      "Basis vectors",
+      "Matrix-vector multiplication",
+      "线性变换",
+      "矩阵乘法"
+    ],
+    "modules": [
+      "ECON0006/0010"
+    ],
+    "routes": [
+      "Concept intuition",
+      "Exam method"
+    ],
+    "method": "先明确 transformation 的输入和输出，再让学生用两个 basis vectors 的像重建任意输入的像，最后把结果写成矩阵乘法。",
+    "sequence": [
+      "说明 vector → vector 的函数",
+      "给出两个 basis vectors 的像",
+      "让学生分解一个新向量",
+      "保留相同系数组合变换后的向量",
+      "将两个像按列写入 matrix",
+      "连接到逐行计算并作变式"
+    ],
+    "student_gap": "会套 matrix multiplication 规则，但不明白为什么这样乘、为什么 columns 有特殊含义。",
+    "original_example": "设线性变换满足\n\n\\[\nT(\\mathbf e_1)=\\begin{pmatrix}2\\\\1\\end{pmatrix},\\qquad\nT(\\mathbf e_2)=\\begin{pmatrix}-1\\\\3\\end{pmatrix}.\n\\]\n\n先由学生写出 \\(\\mathbf v=2\\mathbf e_1+\\mathbf e_2\\)，再得到\n\n\\[\nT(\\mathbf v)=2T(\\mathbf e_1)+T(\\mathbf e_2)\n=\\begin{pmatrix}3\\\\5\\end{pmatrix},\\qquad\nA=\\begin{pmatrix}2&-1\\\\1&3\\end{pmatrix}.\n\\]\n\n最后用 \\(A\\begin{pmatrix}2\\\\1\\end{pmatrix}\\) 核对，说明两种计算表达同一变换。",
+    "diagnostic_question": "给出新的 basis vectors 的像时，能否不背逐项规则，求出一个新向量的像？如果换成非线性函数，这个重建步骤为什么可能失效？",
+    "application_and_limits": "可用于 Week 2 matrix 与 functions 的连接。正式定义使用 additivity 和 homogeneity；图形中的直线、网格和原点是辅助理解，不能用一次画图代替一般性证明。",
+    "evidence_scope": "阅读该集存档 English 字幕全文；另实际查看官方文章中两张静态图示。没有完整观看动画；教学效果待学生独立作答验证。",
+    "sources": [
+      {
+        "title": "Linear transformations and matrices | Chapter 3, Essence of linear algebra",
+        "url": "https://www.youtube.com/watch?v=kYB8IZa5AuE"
+      }
+    ]
+  },
+  {
+    "id": "TM-LA-002",
+    "title": "用输入是否可恢复连接 inverse、column space 与 null space",
+    "topics": [
+      "Inverse matrix",
+      "Linear systems",
+      "Column space",
+      "Null space",
+      "Singular matrix",
+      "逆矩阵",
+      "线性方程组"
+    ],
+    "modules": [
+      "ECON0006/0010"
+    ],
+    "routes": [
+      "Concept intuition",
+      "Advanced review"
+    ],
+    "method": "将 Ax=b 解释为寻找产生输出 b 的输入，分别提问输出是否可到达、可到达时输入是否唯一，再引出 inverse 和信息丢失。",
+    "sequence": [
+      "把方程写成输入输出问题",
+      "先看可逆变换如何恢复输入",
+      "构造两个不同输入产生同一输出",
+      "比较一个可到达输出与一个不可到达输出",
+      "以 column space 和 null space 命名观察到的结构",
+      "回到方程求解与核验"
+    ],
+    "student_gap": "把 inverse 理解成逐个元素取倒数，或认为 singular 一定表示方程没有解。",
+    "original_example": "取\n\n\\[\nA=\\begin{pmatrix}1&2\\\\2&4\\end{pmatrix}.\n\\]\n\n对 \\(\\mathbf b_1=\\begin{pmatrix}3\\\\6\\end{pmatrix}\\)，方程化为 \\(x_1+2x_2=3\\)，有无穷多组解。对 \\(\\mathbf b_2=\\begin{pmatrix}3\\\\7\\end{pmatrix}\\)，两个方程冲突，没有解。\n\n再观察\n\n\\[\nA\\begin{pmatrix}-2\\\\1\\end{pmatrix}=\\begin{pmatrix}0\\\\0\\end{pmatrix}.\n\\]\n\n沿这个非零方向改变输入不会改变输出，因此无法从输出唯一恢复输入。",
+    "diagnostic_question": "保持同一个 singular matrix，只改变右端向量，为什么解的存在性可能改变？若已有一个解，怎样利用 null space 得到另一个解？",
+    "application_and_limits": "先在 square matrices 上讨论通常意义的 inverse。Rank、column space 与 null space 若超出本周 slides，标为 Extension；不要将 square 情形的等价条件直接推广到任意 rectangular matrix。",
+    "evidence_scope": "已读该集存档 English 字幕全文；未实际检查该集动画或配套图像。",
+    "sources": [
+      {
+        "title": "Inverse matrices, column space and null space | Chapter 7, Essence of linear algebra",
+        "url": "https://www.youtube.com/watch?v=uQhTuRlWMxw"
+      }
+    ]
+  },
+  {
+    "id": "TM-LA-003",
+    "title": "先说明 elimination 目标，再用失败情形设计变式",
+    "topics": [
+      "Gaussian elimination",
+      "Pivot",
+      "Row exchange",
+      "Augmented matrix",
+      "消元",
+      "主元"
+    ],
+    "modules": [
+      "ECON0006/0010"
+    ],
+    "routes": [
+      "Exam method",
+      "Advanced review"
+    ],
+    "method": "每次 row operation 先指出要消去哪一个 entry，再计算 multiplier；紧接着问当前 pivot position 为零时能否补救，区分算法暂时受阻和方程结构的问题。",
+    "sequence": [
+      "明确本步要消去的项",
+      "由目标反求 multiplier",
+      "在 augmented matrix 上同步操作右端",
+      "检查 pivot 与 back substitution",
+      "改变一个关键条件",
+      "辨别可换行补救和无唯一解"
+    ],
+    "student_gap": "机械做 row operations，不理解 multiplier；看到对角位置为零就断言 singular；只改左侧而漏改右端。",
+    "original_example": "先给出\n\n\\[\n\\left(\\begin{array}{cc|c}0&1&1\\\\1&2&3\\end{array}\\right).\n\\]\n\n左上角为零，但交换两行即可继续，得到 \\(x_2=1\\)、\\(x_1=1\\)。这不是 singular 的充分证据。\n\n变式改为 \\(x_1+2x_2=5\\)、\\(2x_1+4x_2=11\\)。第二行减去第一行的两倍产生 \\(0=1\\)，说明无解；把 11 改为 10，则得到冗余方程，需要继续讨论自由变量。",
+    "diagnostic_question": "Pivot position 为零是否必然无唯一解？一次 row operation 为什么必须同步改变右端？怎样区分 0=0 与 0=1？",
+    "application_and_limits": "适合应试版 standard method → variation。若用 pivots 求 determinant，需计入 row exchange 和 row scaling 的影响；不能无条件把任意消元所得对角元直接相乘。只在讨论 square system 时把少于 n 个 pivots 与非可逆联系。",
+    "evidence_scope": "阅读 MIT 18.06 Lecture 2 开头约 15 分钟的字幕段落，包含消元目标、pivot、row exchange 与失败情形；未研究整节视频。",
+    "sources": [
+      {
+        "title": "Lecture 2: Elimination with matrices",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-2-elimination-with-matrices/"
+      }
+    ]
+  },
+  {
+    "id": "TM-PROB-001",
+    "title": "先构造 outcome，再推导 counting 公式",
+    "topics": [
+      "Counting",
+      "Multiplication principle",
+      "Permutation",
+      "Combination",
+      "Equiprobable outcomes",
+      "计数",
+      "排列",
+      "组合"
+    ],
+    "modules": [
+      "ECON0005"
+    ],
+    "routes": [
+      "Exam method",
+      "Concept intuition",
+      "Advanced review"
+    ],
+    "method": "先让学生说清一个 outcome 怎样逐阶段产生，再数每阶段选择；由同一结果被数了几次解释 factorial 与 combination 的分母。",
+    "sequence": [
+      "定义正在计数的对象",
+      "逐阶段构造一个 outcome",
+      "检查顺序和重复是否重要",
+      "计算 ordered outcomes",
+      "用统一重复次数连接 unordered outcomes",
+      "做边界与概率模型检查"
+    ],
+    "student_gap": "只凭题目关键词选 permutation 或 combination，不知道何时除以 factorial，或未确认等可能就用有利结果数除以总数。",
+    "original_example": "从 6 位学生中选两位组成无职务小组。先按先后选，得到 \\(6\\times5=30\\) 个 ordered pairs；同一个小组被数了 \\(2!=2\\) 次，所以有\n\n\\[\n\\binom{6}{2}=\\frac{6\\times5}{2!}=15.\n\\]\n\n变式只增加 chair 与 secretary 两个不同职务，此时顺序代表不同结果，答案为 30，不能再除以 \\(2!\\)。",
+    "diagnostic_question": "为什么原题恰好每个小组都被数两次？如果阶段选择数随路径变化，还能直接乘一组固定数字吗？如果结果不等可能，计数比还能当 probability 吗？",
+    "application_and_limits": "Counting 的乘法原理并不要求随机事件 independent；计算概率时的乘法规则需要另查条件。固定阶段乘积需要每个合法前缀拥有相同的下一阶段选择数；除以 k! 需要每个无序结果的重复计数相同。Birthday problem 的 independence 与 uniformity 必须另行说明。",
+    "evidence_scope": "阅读 MIT 6.041SC Lecture 4 的两段字幕：等可能计数、树状构造、permutations，以及 combinations 的双重计数推导与边界检查；没有读完整节字幕。",
+    "sources": [
+      {
+        "title": "Lecture 4: Counting",
+        "url": "https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-4-video-1/"
+      }
+    ]
+  },
+  {
+    "id": "TM-PROB-002",
+    "title": "通过限制与重新归一化建立 conditional probability",
+    "topics": [
+      "Conditional probability",
+      "Sample space",
+      "Renormalisation",
+      "Probability axioms",
+      "条件概率",
+      "样本空间"
+    ],
+    "modules": [
+      "ECON0005"
+    ],
+    "routes": [
+      "Concept intuition",
+      "Exam method"
+    ],
+    "method": "先把注意范围限制到已发生的事件 B，保留其中的相对 probability weights，再把总概率重新缩放为 1，最后写出比值定义。",
+    "sequence": [
+      "给出原始 sample space 和 probability law",
+      "宣布 B 已发生",
+      "排除 B 外的结果",
+      "保留 B 内相对权重",
+      "重新归一化",
+      "写比值并检查条件"
+    ],
+    "student_gap": "知道 conditional probability 的分式，却不明白分母为什么改变，或者将 conditioning 一律理解成等概率删格子。",
+    "original_example": "从标有 1 到 6 的六张牌中等概率抽一张。令 \\(B=\\{2,4,6\\}\\)、\\(A=\\{4,5,6\\}\\)。已知 B 发生后，只考虑 B 内三张牌，其中两张属于 A：\n\n\\[\nP(A\\mid B)=\\frac{P(A\\cap B)}{P(B)}\n=\\frac{2/6}{3/6}=\\frac23.\n\\]\n\n变式把六张牌改为抽取概率不同，要求使用 probability weights，不能继续只数张数。",
+    "diagnostic_question": "为什么 P(B|B)=1？为什么通常 P(A|B) 与 P(B|A) 不同？如果 B 内不同结果的概率不等，应该保留什么？",
+    "application_and_limits": "此比值定义要求 P(B)>0；零概率条件的进一步理论不在本卡范围。MIT 开头的 countable additivity 和 probability-zero 讨论属于 Extension，不自动加入 ECON0005 Week 2 正式核心。Bayes 可作练习桥接，范围仍以 UCL slides 为准。",
+    "evidence_scope": "阅读 MIT 6.041SC Lecture 2 的指定段落，含模型回顾、conditioning 的缩放、定义和条件；另读末尾反向推断说明。字幕中的个别板书数字存在自我纠正或转录歧义，未据此重建原题。",
+    "sources": [
+      {
+        "title": "Lecture 2: Conditioning and Bayes' Rule2",
+        "url": "https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-2-video-2/"
+      }
+    ]
+  },
+  {
+    "id": "TM-PROB-003",
+    "title": "从自然频数与筛选过程引出 Bayes",
+    "topics": [
+      "Bayes theorem",
+      "Prior",
+      "Likelihood",
+      "Posterior",
+      "Base rate",
+      "贝叶斯",
+      "基准率"
+    ],
+    "modules": [
+      "ECON0005"
+    ],
+    "routes": [
+      "Concept intuition",
+      "Advanced review"
+    ],
+    "method": "先让学生识别已知与所求的 conditional probabilities，再用代表性人数追踪筛选后的组成，最后把相同结构写成 prior、likelihood 和 posterior。",
+    "sequence": [
+      "明确要推断的事件和给定信息",
+      "先预测并说出相关数据",
+      "选择便于计算的虚构总体",
+      "分别追踪不同组的筛选人数",
+      "在筛选结果内求比例",
+      "推广为 Bayes 公式并讨论 prior"
+    ],
+    "student_gap": "混淆 P(flag|default) 与 P(default|flag)，或忽略 base rate，只根据分类器准确性作答。",
+    "original_example": "这是虚构的教学模型：1,000 笔贷款中 2% 会 default；系统标记其中的 80%，并误标另外 980 笔中的 5%。标记组中有 \\(20\\times0.8=16\\) 笔 default，以及 \\(980\\times0.05=49\\) 笔非 default。\n\n\\[\nP(\\mathrm{default}\\mid\\mathrm{flag})\n=\\frac{16}{16+49}=\\frac{16}{65}\\approx24.6\\%.\n\\]\n\n变式只改变 prior，要求先预测 posterior 怎样变化，再重算。",
+    "diagnostic_question": "80% 对应哪个方向的条件概率？分母为什么需要包含 false positives？若两个组被标记的概率相同，观察 flag 是否还会改变 prior？",
+    "application_and_limits": "人数是理想化比例模型，不代表真实贷款数据或借贷建议。需要明确两组穷尽且互斥、观察机制与 P(flag)>0。面积图需按 probability mass 绘制，不能拿任意 Venn diagram 的面积当概率。来源提及的心理实验未独立核查，不把其数值作为本项目已验证结论。",
+    "evidence_scope": "已读该集存档 English 字幕全文；另查看官方配套文章的 prior 与 evidence 筛选两张静态图示。没有完整观看动画。",
+    "sources": [
+      {
+        "title": "Bayes theorem, the geometry of changing beliefs",
+        "url": "https://www.youtube.com/watch?v=HZGCoVF3YvM"
+      }
+    ]
+  },
+  {
+    "id": "TM-CALC-001",
+    "title": "通过逐项匹配导数自己构造 Taylor polynomial",
+    "topics": [
+      "Taylor polynomial",
+      "Taylor series",
+      "Local approximation",
+      "Coefficient",
+      "泰勒展开",
+      "局部近似"
+    ],
+    "modules": [
+      "ECON0006/0010"
+    ],
+    "routes": [
+      "Concept intuition",
+      "Advanced review"
+    ],
+    "method": "先提出用简单 polynomial 替代难处理函数的需求，再逐项匹配函数值和 derivatives，让每个 coefficient 解决一个明确问题。",
+    "sequence": [
+      "说明近似要解决什么问题",
+      "选 base point 和 polynomial 阶数",
+      "匹配 value",
+      "匹配 first derivative",
+      "匹配 second derivative并解释 factorial",
+      "比较近处与远处并讨论误差"
+    ],
+    "student_gap": "能抄 Taylor 公式，但不理解 factorial、展开中心以及 polynomial 与 infinite series 的区别。",
+    "original_example": "在 0 附近近似 \\(f(x)=\\ln(1+x)\\)，设 \\(p_2(x)=c_0+c_1x+c_2x^2\\)。匹配条件依次给出\n\n\\[\np_2(0)=f(0)=0,\\qquad p_2'(0)=f'(0)=1,\\qquad\np_2''(0)=f''(0)=-1.\n\\]\n\n因此 \\(c_0=0\\)、\\(c_1=1\\)、\\(2c_2=-1\\)，得到\n\n\\[\n\\ln(1+x)\\approx x-\\frac{x^2}{2}\\quad\\text{在 }x=0\\text{ 附近}.\n\\]\n\n近似式使用 \\(\\approx\\)，匹配点处的条件使用 \\(=\\)。",
+    "diagnostic_question": "为什么 c₂ 不是直接等于 f″(0)？若把展开中心改成 a，为什么使用 (x−a) 的幂？有限阶近似和 infinite series 等于函数分别需要检查什么？",
+    "application_and_limits": "函数值、斜率、二阶变化的匹配先解释清楚，再引入一般公式。不能不加条件地声称加项必然在任意位置提高精度，或存在各阶 derivatives 就保证等于 Taylor series。Week 2 中仅在 slides 支持时作为核心，否则标为 optimisation 桥接或 Extension。",
+    "evidence_scope": "已读 Taylor series 存档 English 字幕全文，包括 coefficient 构造、factorial、换中心及 convergence 范围说明；未检查该集动画。",
+    "sources": [
+      {
+        "title": "Taylor series | Chapter 11, Essence of calculus",
+        "url": "https://www.youtube.com/watch?v=3d6DsjIBzJ4"
+      }
+    ]
+  },
+  {
+    "id": "TM-CALC-002",
+    "title": "从 derivative 的极限逐步得到 linear approximation",
+    "topics": [
+      "Derivative",
+      "Difference quotient",
+      "Linear approximation",
+      "Remainder",
+      "导数",
+      "线性近似"
+    ],
+    "modules": [
+      "ECON0006/0010"
+    ],
+    "routes": [
+      "Concept intuition",
+      "Exam method"
+    ],
+    "method": "固定 base point，逐步区分 finite difference quotient 和其极限；从比值近似到函数增量，再得到局部线性模型。",
+    "sequence": [
+      "固定 base point 与 displacement",
+      "写出 difference quotient",
+      "说明取极限才得到 derivative",
+      "改写为有限小步长的近似",
+      "乘回 displacement",
+      "写函数值近似并讨论 remainder"
+    ],
+    "student_gap": "把有限差商直接等同于 derivative，或在改写公式时不清楚固定量、变化量及误差。",
+    "original_example": "取 \\(f(x)=\\sqrt{x}\\)、base point \\(a=9\\)，有 \\(f'(9)=1/6\\)。因此对充分小的 h，\n\n\\[\nf(9+h)=3+\\frac{h}{6}+o(|h|).\n\\]\n\n代入 \\(h=0.12\\) 得到近似 \\(\\sqrt{9.12}\\approx3.02\\)。让学生分别指出 base point、位移、线性预测与未直接算出的误差。",
+    "diagnostic_question": "为什么有限 h 下不能直接把差商写成 f′(9)？如果需要确定误差不超过某个数，还需要什么信息？",
+    "application_and_limits": "需要在 base point differentiable；预测是局部近似，有限 h 的精度需进一步误差控制。将这一思路迁移到多元时，要明确 derivative 是 linear map，不能仅靠 partial derivatives 存在保证 differentiability。",
+    "evidence_scope": "阅读原视频字幕约 319–600 秒；推荐的官方 clip 覆盖 325–540 秒，超出 clip 的文字仅作上下文，未冒充 clip 的精确推荐时间。",
+    "sources": [
+      {
+        "title": "Clip 3: Linear Approximation and the Definition of the Derivative",
+        "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/resources/clip-3-linear-approximation-and-the-definition-of-the-derivative/"
+      }
+    ]
+  },
+  {
+    "id": "TM-CALC-003",
+    "title": "用路径参数连接 directional derivative 与 gradient",
+    "topics": [
+      "Directional derivative",
+      "Gradient",
+      "Linear map",
+      "Unit vector",
+      "Chain rule",
+      "方向导数",
+      "梯度"
+    ],
+    "modules": [
+      "ECON0006/0010"
+    ],
+    "routes": [
+      "Concept intuition",
+      "Advanced review"
+    ],
+    "method": "从已知的坐标轴方向变化率出发，写出任意直线方向的参数化，再区分每单位距离变化率和随时间变化率，连接 derivative linear map 的 gradient 表示。",
+    "sequence": [
+      "固定 base point",
+      "说明 displacement 与 direction 的区别",
+      "写 h=t u",
+      "将路径代入函数",
+      "用 linear approximation 或 chain rule 求变化率",
+      "检查 unit vector 与速度",
+      "解释 gradient 的 Euclidean 向量表示"
+    ],
+    "student_gap": "看懂 linear approximation 后，仍不知道为什么 gradient 可以与 direction vector 相联系；把方向与速度混为一谈。",
+    "original_example": "令 \\(f(x,y)=x^2+3y\\)，在 \\(\\mathbf p=\\begin{pmatrix}1\\\\2\\end{pmatrix}\\) 处，\n\n\\[\n\\nabla f(\\mathbf p)=\\begin{pmatrix}2\\\\3\\end{pmatrix},\\qquad\n\\mathbf u=\\begin{pmatrix}3/5\\\\4/5\\end{pmatrix},\\qquad\nD_{\\mathbf u}f(\\mathbf p)=\\nabla f(\\mathbf p)\\cdot\\mathbf u=\\frac{18}{5}.\n\\]\n\n若改为路径 \\(\\mathbf r(t)=\\mathbf p+t\\begin{pmatrix}3\\\\4\\end{pmatrix}\\)，在 t=0 的随时间变化率为 18；路径速度为 5，因此每单位距离变化率仍为 \\(18/5\\)。",
+    "diagnostic_question": "把方向向量放大五倍时，随参数的变化率怎样改变？为什么 unit direction 的归一化能区分方向与速度？L(u) 和 gradient 各是什么类型的对象？",
+    "application_and_limits": "在 base point differentiable 时 derivative linear map 可写为 L(h)=∇f(p)·h，使用标准 Euclidean inner product。Unit vector 用于每单位距离变化率；仅有 partial derivatives 存在不充分。Gradient 非零时才有唯一 steepest-ascent unit direction；若为零，各方向一阶变化率均为零。若非本周核心，作为先修桥接。",
+    "evidence_scope": "阅读 MIT 18.02SC Session 38 原视频 1812–2370 秒的字幕，含任意方向、unit speed、路径参数化和几何切片引入。未完整阅读 clip 或检查其动画；linear map 与 gradient 的对象区分是本项目结合既有反馈的教学设计，不能归称为该片段的完整原推导。",
+    "sources": [
+      {
+        "title": "Session 38 Clip: Directional Derivatives",
+        "url": "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/resources/clip-directional-derivatives/"
+      }
+    ]
+  }
+]
